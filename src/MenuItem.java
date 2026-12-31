@@ -21,6 +21,6 @@ public abstract class MenuItem {
             this.price = price;
         }
     }
-
+    public abstract String getDescription();
 
 }
