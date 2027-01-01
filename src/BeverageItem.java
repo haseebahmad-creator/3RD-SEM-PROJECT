@@ -12,6 +12,17 @@ public class BeverageItem extends MenuItem {
         return beverageSize;
     }
 
+    @Override
+    public String getDescription() {
+        String type;
+        if (coldDrink) {
+            type = "Cold";
+        } else {
+            type = "Hot";
+        }
+        return getItemName() + " (" + beverageSize + ", " + type + ") - Rs. " + getPrice();
+    }
+
 
 
 
