@@ -1,10 +1,12 @@
 public class Menu {
 
-
         private MenuItem[] items = new MenuItem[50];
         private int itemCount = 0;
 
 
+    public int getItemCount() {
+        return itemCount;
+    }
         public void addItem(MenuItem item) {
             if (itemCount < items.length && findItem(item.getItemId()) == null) {
                 items[itemCount] = item;
@@ -32,5 +34,11 @@ public class Menu {
             }
             return null;
         }
+        public void displayMenu() {
+            for (int i = 0; i < itemCount; i++) {
+                System.out.println(items[i].getDescription());
+            }
+        }
+
 
     }
