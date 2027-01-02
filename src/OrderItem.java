@@ -1,12 +1,12 @@
 public class OrderItem {
-        private MenuItem menuItem;
-        private int quantity;
-        public OrderItem(MenuItem menuItem,int quantity){
-            this.menuItem=menuItem;
+    private MenuItem menuItem;
+    private int quantity;
+    public OrderItem(MenuItem menuItem,int quantity){
+        this.menuItem=menuItem;
 
-            this.quantity=1;
+        this.quantity=1;
 
-        }
+    }
 
     public MenuItem getMenuItem() {
         return menuItem;
@@ -23,7 +23,7 @@ public class OrderItem {
     }
 
     public double calculateSubtotle(){
-            return menuItem.getPrice() *quantity;
+        return menuItem.getPrice() *quantity;
     }
 }
 
